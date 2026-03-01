@@ -1,0 +1,51 @@
+Customer_ID,Join_Date,Last_Active_Date,Subscription_Type,Monthly_Fee,Churn_Status,Region,Usage_Frequency,Customer_Age,Payment_Method
+CUS-001,2025-01-10,2026-02-15,Premium,49.99,No,North America,45,34,Credit Card
+CUS-002,2025-02-15,2025-04-10,Basic,19.99,Yes,Europe,12,22,PayPal
+CUS-003,2025-01-05,2026-01-20,Pro,29.99,No,Asia,30,41,Credit Card
+CUS-004,2025-03-20,2025-05-15,Basic,19.99,Yes,North America,8,19,PayPal
+CUS-005,2025-06-01,2026-02-28,Premium,49.99,No,Europe,55,28,Credit Card
+CUS-006,2025-01-15,2025-03-10,Basic,19.99,Yes,Asia,5,45,Direct Debit
+CUS-007,2025-04-10,2026-02-20,Pro,29.99,No,North America,35,32,Credit Card
+CUS-008,2025-08-15,2025-10-10,Basic,19.99,Yes,Europe,10,27,PayPal
+CUS-009,2025-02-20,2026-02-25,Premium,49.99,No,North America,50,39,Credit Card
+CUS-010,2025-05-05,2025-07-15,Pro,29.99,Yes,Asia,15,51,PayPal
+CUS-011,2025-01-25,2026-02-10,Premium,49.99,No,Europe,48,31,Credit Card
+CUS-012,2025-03-10,2025-06-20,Basic,19.99,Yes,North America,7,24,Direct Debit
+CUS-013,2025-07-20,2026-02-28,Pro,29.99,No,Europe,32,36,Credit Card
+CUS-014,2025-02-05,2025-04-25,Basic,19.99,Yes,Asia,9,29,PayPal
+CUS-015,2025-10-10,2026-02-26,Premium,49.99,No,North America,52,43,Credit Card
+CUS-016,2025-01-01,2026-03-01,Premium,59.99,No,North America,60,35,Credit Card
+CUS-017,2025-01-15,2025-04-20,Basic,19.99,Yes,Europe,14,21,PayPal
+CUS-018,2025-02-01,2026-02-20,Pro,29.99,No,Asia,33,40,Credit Card
+CUS-019,2025-03-05,2025-06-10,Basic,19.99,Yes,North America,9,25,PayPal
+CUS-020,2025-04-12,2026-01-15,Premium,59.99,No,Europe,58,30,Credit Card
+CUS-021,2025-05-20,2025-08-30,Pro,34.99,Yes,Asia,18,48,Direct Debit
+CUS-022,2025-06-10,2026-02-25,Pro,29.99,No,North America,40,33,Credit Card
+CUS-023,2025-07-01,2025-09-15,Basic,19.99,Yes,Europe,11,26,PayPal
+CUS-024,2025-08-15,2026-02-10,Premium,59.99,No,Asia,51,37,Credit Card
+CUS-025,2025-09-10,2025-12-05,Basic,19.99,Yes,North America,6,23,PayPal
+CUS-026,2025-10-01,2026-02-28,Pro,29.99,No,Europe,38,34,Credit Card
+CUS-027,2025-11-05,2026-03-01,Premium,59.99,No,North America,65,42,Direct Debit
+CUS-028,2025-12-10,2026-02-15,Basic,19.99,Yes,Europe,4,20,PayPal
+CUS-029,2024-11-20,2026-02-20,Premium,59.99,No,Asia,55,38,Credit Card
+CUS-030,2024-12-05,2025-03-10,Pro,34.99,Yes,North America,12,46,PayPal
+CUS-031,2025-01-20,2026-02-28,Premium,59.99,No,Europe,50,33,Credit Card
+CUS-032,2025-02-25,2025-05-30,Basic,19.99,Yes,Asia,8,22,Direct Debit
+CUS-033,2025-03-15,2026-02-10,Pro,29.99,No,North America,36,41,Credit Card
+CUS-034,2025-04-05,2025-07-20,Basic,19.99,Yes,Europe,10,28,PayPal
+CUS-035,2025-05-15,2026-01-05,Premium,59.99,No,Asia,62,39,Credit Card
+CUS-036,2025-06-20,2025-09-15,Pro,34.99,Yes,North America,15,50,PayPal
+CUS-037,2025-07-10,2026-02-25,Premium,49.99,No,Europe,44,32,Credit Card
+CUS-038,2025-08-01,2025-11-10,Basic,19.99,Yes,Asia,7,24,Direct Debit
+CUS-039,2025-09-15,2026-02-20,Pro,29.99,No,North America,31,35,Credit Card
+CUS-040,2025-10-20,2026-01-15,Basic,19.99,Yes,Europe,13,27,PayPal
+CUS-041,2025-11-10,2026-03-01,Premium,59.99,No,Asia,59,44,Credit Card
+CUS-042,2025-12-01,2026-02-10,Pro,34.99,Yes,North America,19,47,PayPal
+CUS-043,2024-10-15,2026-02-28,Premium,49.99,No,Europe,47,36,Credit Card
+CUS-044,2024-11-05,2025-02-15,Basic,19.99,Yes,Asia,5,21,Direct Debit
+CUS-045,2024-12-20,2026-02-25,Pro,29.99,No,North America,34,43,Credit Card
+CUS-046,2025-01-05,2025-04-10,Basic,19.99,Yes,Europe,9,26,PayPal
+CUS-047,2025-02-15,2026-01-20,Premium,59.99,No,Asia,56,31,Credit Card
+CUS-048,2025-03-25,2025-06-30,Pro,34.99,Yes,North America,16,49,PayPal
+CUS-049,2025-04-10,2026-02-28,Premium,59.99,No,Europe,61,35,Credit Card
+CUS-050,2025-05-30,2025-08-15,Basic,19.99,Yes,Asia,6,22,Direct Debit

@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Retainly | Customer Analytics Dashboard</title>
+    <!-- Google Fonts: Inter & Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Main Style -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="light-theme">
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <span class="logo-icon">▲</span>
+                    <span class="logo-text">Retainly</span>
+                </div>
+            </div>
+            <nav class="sidebar-nav">
+                <ul>
+                    <li class="active" data-page="overview">
+                        <span class="icon" data-lucide="layout-dashboard"></span>
+                        <span class="nav-label">Overview</span>
+                    </li>
+                    <li data-page="churn">
+                        <span class="icon" data-lucide="user-minus"></span>
+                        <span class="nav-label">Churn Analysis</span>
+                    </li>
+                    <li data-page="cohort">
+                        <span class="icon" data-lucide="users"></span>
+                        <span class="nav-label">Cohort Analysis</span>
+                    </li>
+                    <li data-page="lifetime">
+                        <span class="icon" data-lucide="calendar"></span>
+                        <span class="nav-label">Customer Lifetime</span>
+                    </li>
+                    <li data-page="risk">
+                        <span class="icon" data-lucide="alert-triangle"></span>
+                        <span class="nav-label">Risk Indicators</span>
+                    </li>
+                </ul>
+            </nav>
+            <div class="sidebar-footer">
+                <button id="theme-toggle" class="btn-icon">
+                    <span class="icon" data-lucide="moon"></span>
+                </button>
+                <div class="user-profile">
+                    <div class="avatar">JS</div>
+                    <div class="user-info">
+                        <p class="name">John Smith</p>
+                        <p class="role">Admin Agent</p>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <header class="top-bar">
+                <div class="page-title-area">
+                    <h1 id="current-page-title">Overview Dashboard</h1>
+                    <p class="page-subtitle">Real-time subscription performance metrics</p>
+                </div>
+                <div class="top-bar-actions">
+                    <button class="btn btn-demo" id="load-demo">
+                        <span class="icon" data-lucide="play-circle"></span>
+                        Load Demo Data
+                    </button>
+                    <div class="upload-zone" id="upload-zone">
+                        <input type="file" id="csv-upload" accept=".csv" hidden>
+                        <button class="btn btn-primary" id="upload-trigger">
+                            <span class="icon" data-lucide="upload"></span>
+                            Upload Dataset
+                        </button>
+                    </div>
+                    <button class="btn btn-secondary" id="export-pdf">
+                        <span class="icon" data-lucide="download"></span>
+                        Export PDF
+                    </button>
+                </div>
+            </header>
+
+            <div class="content-body" id="content-body">
+                <!-- Overview Content (Default) -->
+                <section id="overview-page" class="page-section active">
+                    <!-- KPI Grid -->
+                    <div class="kpi-grid" id="kpi-container">
+                        <!-- KPI Cards will be injected here -->
+                        <div class="kpi-card loading"></div>
+                        <div class="kpi-card loading"></div>
+                        <div class="kpi-card loading"></div>
+                        <div class="kpi-card loading"></div>
+                    </div>
+
+                    <!-- Charts Grid -->
+                    <div class="charts-grid">
+                        <div class="chart-card large">
+                            <div class="card-header">
+                                <h3>Revenue & Churn Trend</h3>
+                                <div class="card-actions">
+                                    <select class="chart-filter">
+                                        <option>Last 6 Months</option>
+                                        <option>Last 12 Months</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="chart-container">
+                                <canvas id="mainTrendChart"></canvas>
+                            </div>
+                        </div>
+                        <div class="chart-card">
+                            <div class="card-header">
+                                <h3>Churn by Subscription</h3>
+                            </div>
+                            <div class="chart-container">
+                                <canvas id="subscriptionChurnChart"></canvas>
+                            </div>
+                        </div>
+                        <div class="chart-card">
+                            <div class="card-header">
+                                <h3>Usage vs. Retention</h3>
+                            </div>
+                            <div class="chart-container">
+                                <canvas id="usageScatterChart"></canvas>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- AI Insights Panel -->
+                    <div class="insights-panel mt-2">
+                        <div class="insights-card">
+                            <div class="card-header">
+                                <h3><span class="icon sparkle" data-lucide="sparkles"></span> AI Driven Insights</h3>
+                            </div>
+                            <div class="insights-grid">
+                                <div class="insight-list">
+                                    <h4>Key Patterns</h4>
+                                    <ul id="insight-list">
+                                        <li class="empty-state">Upload data to see insights</li>
+                                    </ul>
+                                </div>
+                                <div class="recommendation-list">
+                                    <h4>Actionable Recommendations</h4>
+                                    <ul id="recommendation-list">
+                                        <li class="empty-state">Strategic moves will appear here</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Other page sections (initially hidden) -->
+                <section id="churn-page" class="page-section"></section>
+                <section id="cohort-page" class="page-section"></section>
+                <section id="lifetime-page" class="page-section"></section>
+                <section id="risk-page" class="page-section"></section>
+            </div>
+        </main>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script src="app.js" type="module"></script>
+</body>
+
+</html>
